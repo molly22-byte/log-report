@@ -1,0 +1,169 @@
+Trial log-report__sdERnss failed: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__sdernss__env --project-directory C:\Users\mouli\OneDrive\Desktop\log-report\environment -f C:\Users\mouli\AppData\Local\Temp\tmptophqh2s\log-report__sdERnss__env-docker-compose-resources.json -f C:\Users\mouli\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker-compose-build.yaml -f C:\Users\mouli\AppData\Local\Temp\tmps9rs6hzq\docker-compose-mounts.json build. Return code: 1. Stdout:  Image log-report__sdernss__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 599B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 230B 0.1s done
+#2 DONE 0.1s
+
+#3 [internal] load metadata for docker.io/library/python:3.10.11
+#3 ...
+
+#4 [auth] library/python:pull token for registry-1.docker.io
+#4 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.10.11
+#3 DONE 4.5s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 2B done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 32B 0.0s done
+#6 DONE 0.0s
+
+#7 [1/5] FROM docker.io/library/python:3.10.11@sha256:f5ef86211c0ef0db2e3059787088221602cad7e11b238246e406aa7bbd7edc41
+#7 resolve docker.io/library/python:3.10.11@sha256:f5ef86211c0ef0db2e3059787088221602cad7e11b238246e406aa7bbd7edc41
+#7 resolve docker.io/library/python:3.10.11@sha256:f5ef86211c0ef0db2e3059787088221602cad7e11b238246e406aa7bbd7edc41 0.0s done
+#7 CANCELED
+
+#8 [3/5] WORKDIR /app
+#8 CACHED
+
+#9 [4/5] COPY access.log /app/access.log
+#9 CACHED
+
+#10 [2/5] RUN pip install --no-cache-dir pytest==8.4.1 pytest-json-ctrf==0.3.5
+#10 CACHED
+
+#11 [5/5] COPY tests/test_outputs.py /app/tests/test_outputs.py
+#11 ERROR: failed to calculate checksum of ref s2u7ar4lseudin3zktkpi1ql1::vx1aketw50i3a8k9lm88tm7cn: "/tests/test_outputs.py": not found
+------
+ > [5/5] COPY tests/test_outputs.py /app/tests/test_outputs.py:
+------
+Dockerfile:8
+
+--------------------
+
+   6 |     
+
+   7 |     COPY access.log /app/access.log
+
+   8 | >>> COPY tests/test_outputs.py /app/tests/test_outputs.py
+
+   9 |     
+
+--------------------
+
+failed to solve: failed to compute cache key: failed to calculate checksum of ref s2u7ar4lseudin3zktkpi1ql1::vx1aketw50i3a8k9lm88tm7cn: "/tests/test_outputs.py": not found
+
+. Stderr: None. 
+Collecting main service artifacts
+Failed to download artifact '/app/report.json' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "C:\Users\mouli\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\trial\trial.py", line 350, in run
+    await self._prepare()
+  File "C:\Users\mouli\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\trial\trial.py", line 379, in _prepare
+    await self._setup_agent_environment()
+  File "C:\Users\mouli\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\trial\trial.py", line 1097, in _setup_agent_environment
+    await self._start_agent_environment()
+  File "C:\Users\mouli\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\trial\trial.py", line 1103, in _start_agent_environment
+    await asyncio.wait_for(
+    ...<4 lines>...
+    )
+  File "C:\Users\mouli\AppData\Roaming\uv\python\cpython-3.13-windows-x86_64-none\Lib\asyncio\tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\mouli\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 865, in start
+    await self._run_docker_compose_command(["build"])
+  File "C:\Users\mouli\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 631, in _run_docker_compose_command
+    raise RuntimeError(
+    ...<5 lines>...
+    )
+RuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__sdernss__env --project-directory C:\Users\mouli\OneDrive\Desktop\log-report\environment -f C:\Users\mouli\AppData\Local\Temp\tmptophqh2s\log-report__sdERnss__env-docker-compose-resources.json -f C:\Users\mouli\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker-compose-build.yaml -f C:\Users\mouli\AppData\Local\Temp\tmps9rs6hzq\docker-compose-mounts.json build. Return code: 1. Stdout:  Image log-report__sdernss__env-main Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 599B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 230B 0.1s done
+#2 DONE 0.1s
+
+#3 [internal] load metadata for docker.io/library/python:3.10.11
+#3 ...
+
+#4 [auth] library/python:pull token for registry-1.docker.io
+#4 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.10.11
+#3 DONE 4.5s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 2B done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 32B 0.0s done
+#6 DONE 0.0s
+
+#7 [1/5] FROM docker.io/library/python:3.10.11@sha256:f5ef86211c0ef0db2e3059787088221602cad7e11b238246e406aa7bbd7edc41
+#7 resolve docker.io/library/python:3.10.11@sha256:f5ef86211c0ef0db2e3059787088221602cad7e11b238246e406aa7bbd7edc41
+#7 resolve docker.io/library/python:3.10.11@sha256:f5ef86211c0ef0db2e3059787088221602cad7e11b238246e406aa7bbd7edc41 0.0s done
+#7 CANCELED
+
+#8 [3/5] WORKDIR /app
+#8 CACHED
+
+#9 [4/5] COPY access.log /app/access.log
+#9 CACHED
+
+#10 [2/5] RUN pip install --no-cache-dir pytest==8.4.1 pytest-json-ctrf==0.3.5
+#10 CACHED
+
+#11 [5/5] COPY tests/test_outputs.py /app/tests/test_outputs.py
+#11 ERROR: failed to calculate checksum of ref s2u7ar4lseudin3zktkpi1ql1::vx1aketw50i3a8k9lm88tm7cn: "/tests/test_outputs.py": not found
+------
+ > [5/5] COPY tests/test_outputs.py /app/tests/test_outputs.py:
+------
+Dockerfile:8
+
+--------------------
+
+   6 |     
+
+   7 |     COPY access.log /app/access.log
+
+   8 | >>> COPY tests/test_outputs.py /app/tests/test_outputs.py
+
+   9 |     
+
+--------------------
+
+failed to solve: failed to compute cache key: failed to calculate checksum of ref s2u7ar4lseudin3zktkpi1ql1::vx1aketw50i3a8k9lm88tm7cn: "/tests/test_outputs.py": not found
+
+. Stderr: None. 
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\mouli\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\trial\artifact_handler.py", line 330, in _download_artifact
+    await source_env.service_download_file(
+    ...<3 lines>...
+    )
+  File "C:\Users\mouli\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 1025, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "C:\Users\mouli\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 1010, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "C:\Users\mouli\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker_unix.py", line 185, in download_file
+    await self._env._run_docker_compose_command(
+    ...<2 lines>...
+    )
+  File "C:\Users\mouli\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 631, in _run_docker_compose_command
+    raise RuntimeError(
+    ...<5 lines>...
+    )
+RuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__sdernss__env --project-directory C:\Users\mouli\OneDrive\Desktop\log-report\environment -f C:\Users\mouli\AppData\Local\Temp\tmptophqh2s\log-report__sdERnss__env-docker-compose-resources.json -f C:\Users\mouli\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker-compose-build.yaml -f C:\Users\mouli\AppData\Local\Temp\tmps9rs6hzq\docker-compose-mounts.json cp main:/app/report.json jobs\2026-07-18__23-21-24\log-report__sdERnss\artifacts\app\report.json. Return code: 1. Stdout: no container found for service "main"
+. Stderr: None. 
+Not retrying trial because the maximum number of retries has been reached

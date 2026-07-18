@@ -1,0 +1,3 @@
+Skipping image OS validation for hb__17ae4a974c3a3238095c041ba1855575: docker inspect returned 1
+Collecting main service artifacts
+Trial log-report__dsnWVXZ failed: No reward file found at jobs\2026-07-18__23-34-52\log-report__dsnWVXZ\verifier\reward.txt or jobs\2026-07-18__23-34-52\log-report__dsnWVXZ\verifier\reward.json

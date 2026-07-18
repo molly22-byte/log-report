@@ -1,0 +1,3 @@
+Skipping image OS validation for hb__0bf53199b67d75f31f94aa4c1e97ebdf: docker inspect returned 1
+Collecting main service artifacts
+Trial log-report__jSiAShJ failed: No reward file found at jobs\2026-07-18__23-46-08\log-report__jSiAShJ\verifier\reward.txt or jobs\2026-07-18__23-46-08\log-report__jSiAShJ\verifier\reward.json

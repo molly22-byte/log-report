@@ -1,0 +1,93 @@
+{
+    "id": "eefa67a0-0ca2-4988-907d-5193c48f91ce",
+    "task_name": "dynamo/log-report",
+    "trial_name": "log-report__CUceh6W",
+    "trial_uri": "file:///C:/Users/mouli/OneDrive/Desktop/log-report/jobs/2026-07-18__23-07-14/log-report__CUceh6W",
+    "task_id": {
+        "path": "."
+    },
+    "source": null,
+    "task_checksum": "81330cdc6e21b9dd5524170c34a4442159736b485af4cecc731969a042c9e9fa",
+    "config": {
+        "task": {
+            "path": ".",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "log-report__CUceh6W",
+        "trials_dir": "jobs\\2026-07-18__23-07-14",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "45aeea89-e7f1-44cc-9889-04cd080db4fb"
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": null,
+    "verifier_result": null,
+    "exception_info": {
+        "exception_type": "RuntimeError",
+        "exception_message": "Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__cuceh6w__env --project-directory C:\\Users\\mouli\\OneDrive\\Desktop\\log-report\\environment -f C:\\Users\\mouli\\AppData\\Local\\Temp\\tmppd858wn_\\log-report__CUceh6W__env-docker-compose-resources.json -f C:\\Users\\mouli\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\environments\\docker\\docker-compose-build.yaml -f C:\\Users\\mouli\\AppData\\Local\\Temp\\tmp43ml0r69\\docker-compose-mounts.json build. Return code: 1. Stdout:  Image log-report__cuceh6w__env-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 599B 0.0s done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 230B 0.0s done\n#2 DONE 0.1s\n\n#3 [internal] load metadata for docker.io/library/python:3.10.11\n#3 ...\n\n#4 [auth] library/python:pull token for registry-1.docker.io\n#4 DONE 0.0s\n\n#3 [internal] load metadata for docker.io/library/python:3.10.11\n#3 DONE 6.2s\n\n#5 [internal] load .dockerignore\n#5 transferring context: 2B done\n#5 DONE 0.1s\n\n#6 [internal] load build context\n#6 transferring context: 515B 0.0s done\n#6 DONE 0.1s\n\n#7 [2/5] RUN pip install --no-cache-dir pytest==8.4.1 pytest-json-ctrf==0.3.5\n#7 CACHED\n\n#8 [3/5] WORKDIR /app\n#8 CACHED\n\n#9 [4/5] COPY access.log /app/access.log\n#9 CACHED\n\n#10 [5/5] COPY tests/test_outputs.py /app/tests/test_outputs.py\n#10 ERROR: failed to calculate checksum of ref s2u7ar4lseudin3zktkpi1ql1::oanhl3zmw8fgec4s1hcvwxc8o: \"/tests/test_outputs.py\": not found\n\n#11 [1/5] FROM docker.io/library/python:3.10.11@sha256:f5ef86211c0ef0db2e3059787088221602cad7e11b238246e406aa7bbd7edc41\n#11 resolve docker.io/library/python:3.10.11@sha256:f5ef86211c0ef0db2e3059787088221602cad7e11b238246e406aa7bbd7edc41 0.1s done\n#11 CANCELED\n------\n > [5/5] COPY tests/test_outputs.py /app/tests/test_outputs.py:\n------\nDockerfile:8\n\n--------------------\n\n   6 |     \n\n   7 |     COPY access.log /app/access.log\n\n   8 | >>> COPY tests/test_outputs.py /app/tests/test_outputs.py\n\n   9 |     \n\n--------------------\n\nfailed to solve: failed to compute cache key: failed to calculate checksum of ref s2u7ar4lseudin3zktkpi1ql1::oanhl3zmw8fgec4s1hcvwxc8o: \"/tests/test_outputs.py\": not found\n\n. Stderr: None. ",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\mouli\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 350, in run\n    await self._prepare()\n  File \"C:\\Users\\mouli\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 379, in _prepare\n    await self._setup_agent_environment()\n  File \"C:\\Users\\mouli\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 1097, in _setup_agent_environment\n    await self._start_agent_environment()\n  File \"C:\\Users\\mouli\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 1103, in _start_agent_environment\n    await asyncio.wait_for(\n    ...<4 lines>...\n    )\n  File \"C:\\Users\\mouli\\AppData\\Roaming\\uv\\python\\cpython-3.13-windows-x86_64-none\\Lib\\asyncio\\tasks.py\", line 507, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"C:\\Users\\mouli\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\environments\\docker\\docker.py\", line 865, in start\n    await self._run_docker_compose_command([\"build\"])\n  File \"C:\\Users\\mouli\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\environments\\docker\\docker.py\", line 631, in _run_docker_compose_command\n    raise RuntimeError(\n    ...<5 lines>...\n    )\nRuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__cuceh6w__env --project-directory C:\\Users\\mouli\\OneDrive\\Desktop\\log-report\\environment -f C:\\Users\\mouli\\AppData\\Local\\Temp\\tmppd858wn_\\log-report__CUceh6W__env-docker-compose-resources.json -f C:\\Users\\mouli\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\environments\\docker\\docker-compose-build.yaml -f C:\\Users\\mouli\\AppData\\Local\\Temp\\tmp43ml0r69\\docker-compose-mounts.json build. Return code: 1. Stdout:  Image log-report__cuceh6w__env-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 599B 0.0s done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 230B 0.0s done\n#2 DONE 0.1s\n\n#3 [internal] load metadata for docker.io/library/python:3.10.11\n#3 ...\n\n#4 [auth] library/python:pull token for registry-1.docker.io\n#4 DONE 0.0s\n\n#3 [internal] load metadata for docker.io/library/python:3.10.11\n#3 DONE 6.2s\n\n#5 [internal] load .dockerignore\n#5 transferring context: 2B done\n#5 DONE 0.1s\n\n#6 [internal] load build context\n#6 transferring context: 515B 0.0s done\n#6 DONE 0.1s\n\n#7 [2/5] RUN pip install --no-cache-dir pytest==8.4.1 pytest-json-ctrf==0.3.5\n#7 CACHED\n\n#8 [3/5] WORKDIR /app\n#8 CACHED\n\n#9 [4/5] COPY access.log /app/access.log\n#9 CACHED\n\n#10 [5/5] COPY tests/test_outputs.py /app/tests/test_outputs.py\n#10 ERROR: failed to calculate checksum of ref s2u7ar4lseudin3zktkpi1ql1::oanhl3zmw8fgec4s1hcvwxc8o: \"/tests/test_outputs.py\": not found\n\n#11 [1/5] FROM docker.io/library/python:3.10.11@sha256:f5ef86211c0ef0db2e3059787088221602cad7e11b238246e406aa7bbd7edc41\n#11 resolve docker.io/library/python:3.10.11@sha256:f5ef86211c0ef0db2e3059787088221602cad7e11b238246e406aa7bbd7edc41 0.1s done\n#11 CANCELED\n------\n > [5/5] COPY tests/test_outputs.py /app/tests/test_outputs.py:\n------\nDockerfile:8\n\n--------------------\n\n   6 |     \n\n   7 |     COPY access.log /app/access.log\n\n   8 | >>> COPY tests/test_outputs.py /app/tests/test_outputs.py\n\n   9 |     \n\n--------------------\n\nfailed to solve: failed to compute cache key: failed to calculate checksum of ref s2u7ar4lseudin3zktkpi1ql1::oanhl3zmw8fgec4s1hcvwxc8o: \"/tests/test_outputs.py\": not found\n\n. Stderr: None. \n",
+        "occurred_at": "2026-07-18T23:07:39.558501"
+    },
+    "started_at": "2026-07-18T17:37:17.348417Z",
+    "finished_at": "2026-07-18T17:37:40.793901Z",
+    "environment_setup": {
+        "started_at": "2026-07-18T17:37:17.738605Z",
+        "finished_at": "2026-07-18T17:37:39.550978Z"
+    },
+    "agent_setup": null,
+    "agent_execution": null,
+    "verifier": null,
+    "step_results": null
+}
